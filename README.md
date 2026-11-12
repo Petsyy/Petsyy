@@ -6,7 +6,7 @@ I'm **Software Developer** with a passion for building clean, user-friendly webs
 # Skills & Expertise
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,js,ts,php,mongodb,express,react,nodejs,tailwind,laravel,mysql" />
+    <img src="https://skillicons.dev/icons?i=python,js,ts,php,mongodb,express,react,nodejs,tailwind,laravel,mysql,postman" />
   </a>
 </p>
 
